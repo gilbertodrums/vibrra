@@ -141,6 +141,8 @@ jobs:
 
   supply-chain:
     name: Supply Chain (Socket.dev)
+    # TODO: Set to false once SOCKET_SECURITY_API_KEY secret is configured
+    continue-on-error: true
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
