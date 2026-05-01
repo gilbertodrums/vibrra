@@ -2,5 +2,15 @@
   "name": "@stton/eslint-config",
   "version": "0.0.0",
   "private": true,
-  "files": ["*.js"]
+  "files": [
+    "*.js"
+  ],
+  "dependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.2.1",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-security": "4.0.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.59.1"
+  }
 }
