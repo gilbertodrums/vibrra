@@ -1,0 +1,13 @@
+{
+  "name": "@stton/signaling",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"[signaling] No build configured yet\"",
+    "dev": "echo \"[signaling] No dev server configured yet\"",
+    "lint": "echo \"[signaling] No linter configured yet\"",
+    "typecheck": "echo \"[signaling] No typecheck configured yet\"",
+    "test": "echo \"[signaling] No tests configured yet\"",
+    "clean": "rimraf dist .turbo node_modules"
+  }
+}

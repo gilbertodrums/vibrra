@@ -1,0 +1,12 @@
+{
+  "name": "@stton/utils",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"[utils] No build configured yet\"",
+    "lint": "echo \"[utils] No linter configured yet\"",
+    "typecheck": "echo \"[utils] No typecheck configured yet\"",
+    "test": "echo \"[utils] No tests configured yet\"",
+    "clean": "rimraf dist .turbo node_modules"
+  }
+}

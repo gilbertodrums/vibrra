@@ -1,0 +1,12 @@
+{
+  "name": "@stton/ui",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"[ui] No build configured yet\"",
+    "lint": "echo \"[ui] No linter configured yet\"",
+    "typecheck": "echo \"[ui] No typecheck configured yet\"",
+    "test": "echo \"[ui] No tests configured yet\"",
+    "clean": "rimraf dist .turbo node_modules"
+  }
+}

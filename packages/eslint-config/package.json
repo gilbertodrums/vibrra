@@ -1,0 +1,6 @@
+{
+  "name": "@stton/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "files": ["*.js"]
+}

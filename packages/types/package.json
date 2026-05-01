@@ -1,0 +1,11 @@
+{
+  "name": "@stton/types",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"[types] No build configured yet\"",
+    "lint": "echo \"[types] No linter configured yet\"",
+    "typecheck": "echo \"[types] No typecheck configured yet\"",
+    "clean": "rimraf dist .turbo node_modules"
+  }
+}

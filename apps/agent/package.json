@@ -1,0 +1,12 @@
+{
+  "name": "@stton/agent",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"[agent] No build configured yet (Tauri — Fase 2)\"",
+    "lint": "echo \"[agent] No linter configured yet\"",
+    "typecheck": "echo \"[agent] No typecheck configured yet\"",
+    "test": "echo \"[agent] No tests configured yet\"",
+    "clean": "rimraf dist .turbo node_modules"
+  }
+}
