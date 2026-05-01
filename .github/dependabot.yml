@@ -1,0 +1,44 @@
+version: 2
+updates:
+  # --- npm packages ---
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Pacific/Auckland"
+    open-pull-requests-limit: 10
+    labels:
+      - "dependencies"
+      - "automated"
+    groups:
+      # Group all devDependencies into a single weekly PR
+      dev-dependencies:
+        dependency-type: "development"
+        exclude-patterns:
+          - "eslint*"
+          - "typescript*"
+          - "turbo"
+          - "@commitlint/*"
+        update-types:
+          - "minor"
+          - "patch"
+    # Critical deps get individual PRs for visibility
+    ignore:
+      # Don't auto-update major versions — review manually
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  # --- GitHub Actions ---
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Pacific/Auckland"
+    open-pull-requests-limit: 5
+    labels:
+      - "ci"
+      - "automated"
